@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /prisijungti
+
+Sitemap: https://www.sauliausgeles.com/sitemap.xml
